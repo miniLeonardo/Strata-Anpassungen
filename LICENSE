@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Dieses Projekt enthält kurze Ausschnitte aus folgender Software, beide unter MIT-Lizenz:
-
-Strata – Copyright (c) 2026 Niko1221 and the Strata contributors
-https://github.com/Niko1221/Strata
-
-deepseek-harness (@deepseek-ai/dsh-tool-ask-user) – Copyright (c) the deepseek-harness authors
-https://github.com/deepseek-ai/deepseek-harness
-
-Für diese Ausschnitte gilt die oben stehende MIT-Lizenz mit dem jeweiligen Copyright-Hinweis.

@@ -133,5 +133,5 @@ eigene Einträge in „Your rules“ außerhalb der Markierungen bleiben unberü
 
 ## Lizenz
 
-MIT, siehe [LICENSE](LICENSE). Dort stehen auch die Copyright-Hinweise für die enthaltenen Ausschnitte aus Strata und
-deepseek-harness.
+MIT, siehe [LICENSE](LICENSE). Die Copyright-Hinweise für die enthaltenen Ausschnitte aus Strata und deepseek-harness
+stehen in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
