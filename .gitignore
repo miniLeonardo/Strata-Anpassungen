@@ -1,0 +1,4 @@
+# Vom Skript angelegte Testkopien und Protokolle gehören nicht ins Repo
+*.log
+*.vorher.ps1
+*.zip

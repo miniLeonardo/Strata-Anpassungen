@@ -1,0 +1,3 @@
+# Feste Zeilenenden: LF überall, nur der Starter für cmd.exe mit CRLF
+* text=auto eol=lf
+*.cmd text eol=crlf
